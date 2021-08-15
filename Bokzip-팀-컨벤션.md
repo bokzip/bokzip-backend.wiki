@@ -21,7 +21,7 @@ Tab만 사용한다.
 <br>
 
 ## Commit Message Convention
-`[Commit Type] 커밋 내용 설명`
+`[Commit Type:#이슈번호] 커밋 내용 설명`
 
 카테고리만 영어로 작성, 나머지 한글로 작성
 
