@@ -1,4 +1,4 @@
-## Coding Convention
+## 1. Coding Convention
 ### Naming
 
 클래스 명은 대문자로 시작한다.
@@ -20,7 +20,7 @@ Tab만 사용한다.
 
 <br>
 
-## Commit Message Convention
+## 2. Commit Message Convention
 `[Commit Type:#이슈번호] 커밋 내용 설명`
 
 카테고리만 영어로 작성, 나머지 한글로 작성
@@ -47,5 +47,5 @@ Tab만 사용한다.
 
 <br>
 
-## Issue Title
+## 3. Issue Title
 `[Commit Type] 이슈 제목, 커밋 타입 라벨, 담당자 이름 라벨, Assignee 추가`
