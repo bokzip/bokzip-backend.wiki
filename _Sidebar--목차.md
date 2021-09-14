@@ -5,6 +5,7 @@
 ### front-end
 
 ### back-end
+- [git action과 heroku를 이용하여 CI/CD)(https://github.com/bokzip/bokzip-backend/wiki/Git-action%EA%B3%BC-Heroku%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%98%EC%97%AC-CI-CD)
 
 ### :pencil: 트러블 슈팅
 - [Heroku를 이용한 CI/CD 시 발생한 문제](https://github.com/bokzip/bokzip-backend/wiki/Heroku%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-CI-CD-%EC%8B%9C-%EB%B0%9C%EC%83%9D%ED%95%9C-%EB%AC%B8%EC%A0%9C)
