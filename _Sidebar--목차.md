@@ -7,4 +7,4 @@
 ### back-end
 
 ### :pencil: 트러블 슈팅
-
+- [Heroku를 이용한 CI/CD](https://github.com/bokzip/bokzip-backend/wiki/Heroku-%EB%B0%B0%ED%8F%AC)
