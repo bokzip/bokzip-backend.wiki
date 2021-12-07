@@ -60,7 +60,8 @@ spring boot 2.5.0버전 이상부터는 gradle로 빌드를 할때 jar파일이 
 
 (1)의 .jar는 해당 프로젝트에 필요한 모든 의존성이 같이 추가된것으로 MANIFEST.MF까지 모두 정상적인 형태로 나오지만, (2)의 plain.jar는 의존성을 제외하고 딱 프로젝트에 있는 자원들만 jar로 만든것으로 spring 관련 의존성이 빠져 MANIFEST.MF에 Main메소드의 위치가 나오지 않는다.
 
-**결론! bootJar task로 jar파일 생성한 걸 target 폴더에 넣어두어야 heroku에서 배포된다!**
+_**결론! bootJar task로 jar파일 생성한 걸 target 폴더에 넣어두어야 heroku에서 배포된다!**_
+-> **결론! bootJar task로 jar파일 생성되도록 변경한다** target폴더에 안넣어놔도 됨!! (21.12.07)
 
 ### 2. 예전에 빌드는 성공했지만, 배포는 안된 문제
 
